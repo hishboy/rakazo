@@ -992,8 +992,7 @@ msgstr "@{0}, {details}"
 msgid "@{name}"
 msgstr "@{name}"
 
-#: apps/mobile/lib/bots/bot-template-copy.ts
-#: apps/web/src/components/bot-templates/bot-template-copy.ts
+#: packages/i18n/src/bot-template-copy.ts
 msgid "**12 new since 8:00**\n"
 "\n"
 "**Reply needed**\n"
@@ -1015,8 +1014,7 @@ msgstr "**12 baru sejak 08.00**\n"
 "\n"
 "**Prioritas rendah**: 7 buletin dan notifikasi"
 
-#: apps/mobile/lib/bots/bot-template-copy.ts
-#: apps/web/src/components/bot-templates/bot-template-copy.ts
+#: packages/i18n/src/bot-template-copy.ts
 msgid "**2 pull requests are waiting on you**\n"
 "\n"
 "**#482 Add retry to webhook delivery**\n"
@@ -1038,8 +1036,7 @@ msgstr "**2 pull request menunggu Anda**\n"
 "**#479 Perbaiki penguraian tanggal di laporan**\n"
 "Terlihat bagus. Saran tinjauan: setujui."
 
-#: apps/mobile/lib/bots/bot-template-copy.ts
-#: apps/web/src/components/bot-templates/bot-template-copy.ts
+#: packages/i18n/src/bot-template-copy.ts
 msgid "**This week**\n"
 "\n"
 "**Open-source AI agents**\n"
@@ -1061,8 +1058,7 @@ msgstr "**Minggu ini**\n"
 "\n"
 "Tidak ada yang baru tentang daur ulang baterai."
 
-#: apps/mobile/lib/bots/bot-template-copy.ts
-#: apps/web/src/components/bot-templates/bot-template-copy.ts
+#: packages/i18n/src/bot-template-copy.ts
 msgid "**Thursday**\n"
 "\n"
 "**Calendar**\n"
@@ -1190,8 +1186,7 @@ msgstr "Langganan diperlukan untuk menggunakan Rakazo."
 msgid "A unified calendar of dated records, routines, and meetings"
 msgstr "Satu kalender untuk rekaman bertanggal, rutinitas, dan rapat"
 
-#: apps/mobile/lib/bots/bot-template-copy.ts
-#: apps/web/src/components/bot-templates/bot-template-copy.ts
+#: packages/i18n/src/bot-template-copy.ts
 msgid "A weekly digest of what changed on topics you follow"
 msgstr "Ringkasan mingguan tentang perubahan pada topik yang Anda ikuti"
 
@@ -1223,6 +1218,11 @@ msgstr "Rahasia kunci akses"
 #: apps/web/src/pages/integrations/McpServerForm.tsx
 msgid "Access token (optional)"
 msgstr "Token akses (opsional)"
+
+#. js-lingui-explicit-id
+#: packages/i18n/src/avatar-messages.ts
+msgid "Accessory"
+msgstr ""
 
 #: apps/mobile/app/(settings)/_layout.tsx
 #: apps/mobile/app/paywall.tsx
@@ -2265,6 +2265,11 @@ msgstr "Artefak"
 msgid "Artifacts"
 msgstr "Artefak"
 
+#. js-lingui-explicit-id
+#: packages/i18n/src/avatar-messages.ts
+msgid "Artist"
+msgstr ""
+
 #: apps/mobile/components/integrations/tool-permissions.tsx
 #: apps/mobile/components/settings/approval-settings-rows.tsx
 #: apps/web/src/components/settings/ApprovalRulesSettings.tsx
@@ -2440,6 +2445,11 @@ msgstr "Tersedia untuk"
 msgid "Available to shell commands as {commandVariable}"
 msgstr "Tersedia untuk perintah shell sebagai {commandVariable}"
 
+#. js-lingui-explicit-id
+#: packages/i18n/src/avatar-messages.ts
+msgid "Avatar"
+msgstr ""
+
 #: apps/web/src/pages/shell/bots/avatar-studio-popover.tsx
 msgid "Avatar Studio"
 msgstr "Studio Avatar"
@@ -2546,6 +2556,11 @@ msgstr "Autentikasi dasar"
 msgid "Basic auth ({username})"
 msgstr "Autentikasi dasar ({username})"
 
+#. js-lingui-explicit-id
+#: packages/i18n/src/avatar-messages.ts
+msgid "Beanie"
+msgstr ""
+
 #: packages/i18n/src/app-icon.ts
 msgid "Beanie"
 msgstr "Kupluk"
@@ -2590,6 +2605,11 @@ msgid "Billing period"
 msgstr "Periode penagihan"
 
 #. js-lingui-explicit-id
+#: packages/i18n/src/avatar-messages.ts
+msgid "Birds"
+msgstr ""
+
+#. js-lingui-explicit-id
 #: packages/i18n/src/vault.ts
 msgid "Block"
 msgstr "Blokir"
@@ -2610,6 +2630,11 @@ msgstr "Diblokir"
 #: apps/web/src/pages/space/Collections.tsx
 msgid "Board"
 msgstr "Papan"
+
+#. js-lingui-explicit-id
+#: packages/i18n/src/avatar-messages.ts
+msgid "Book"
+msgstr ""
 
 #: apps/web/src/pages/shell/computers/use-computer-controls.tsx
 #: packages/i18n/src/computer-preview.ts
@@ -2851,6 +2876,11 @@ msgstr "Tombol “{button}” · dibaca dari halaman, belum diperiksa"
 msgid "Cached"
 msgstr "Tersimpan di cache"
 
+#. js-lingui-explicit-id
+#: packages/i18n/src/avatar-messages.ts
+msgid "Calendar"
+msgstr ""
+
 #: apps/mobile/app/_layout.tsx
 #: apps/mobile/app/(settings)/labs.tsx
 #: apps/mobile/app/calendar/index.tsx
@@ -2942,6 +2972,11 @@ msgstr "Panggilan memerlukan transkripsi"
 #: apps/web/src/pages/settings/settings-nav.ts
 msgid "Calls, dictation, and replies read aloud."
 msgstr "Panggilan, dikte, dan balasan dibacakan dengan lantang."
+
+#. js-lingui-explicit-id
+#: packages/i18n/src/avatar-messages.ts
+msgid "Camera"
+msgstr ""
 
 #: apps/mobile/lib/thread/send/thread-attachments.ts
 msgid "Camera"
@@ -3226,6 +3261,11 @@ msgstr "Mengubah…"
 #: packages/i18n/src/routine-event-messages.ts
 msgid "channel"
 msgstr "saluran"
+
+#. js-lingui-explicit-id
+#: packages/i18n/src/avatar-messages.ts
+msgid "Chart"
+msgstr ""
 
 #: apps/web/src/pages/shell/chat/message-cards.tsx
 msgid "Chart failed to render: {error}"
@@ -3728,6 +3768,11 @@ msgstr "Kode"
 #: apps/web/src/components/models/SubscriptionSignInSteps.tsx
 msgid "Code from {host}"
 msgstr "Kode dari {host}"
+
+#. js-lingui-explicit-id
+#: packages/i18n/src/avatar-messages.ts
+msgid "Coffee"
+msgstr ""
 
 #. placeholder {0}: headerName(group)
 #: apps/web/src/pages/shell/sidebar/sidebar-roster.tsx
@@ -6055,6 +6100,7 @@ msgstr "Tidak dapat mengirim email"
 msgid "Couldn't send reply"
 msgstr "Tidak dapat mengirim balasan"
 
+#: apps/mobile/app/(settings)/general.tsx
 #: apps/web/src/pages/shell/bots/custom-avatars-option.tsx
 msgid "Couldn't start generating avatars"
 msgstr "Tidak dapat mulai membuat avatar"
@@ -6342,7 +6388,7 @@ msgstr "Kata sandi saat ini"
 msgid "Current plan"
 msgstr "Paket saat ini"
 
-#: apps/web/src/pages/shell/bots/custom-avatars-option.tsx
+#: apps/web/src/pages/shell/bots/avatar-pack-picker.tsx
 msgid "Custom"
 msgstr "Kustom"
 
@@ -6362,6 +6408,10 @@ msgstr "Server kustom"
 #: apps/mobile/app/sign-in.tsx
 msgid "Custom server {host}"
 msgstr "Server kustom {host}"
+
+#: apps/mobile/components/bots/avatar-pack-picker.tsx
+msgid "Custom…"
+msgstr ""
 
 #: apps/mobile/app/new-space.tsx
 #: apps/web/src/pages/shell/create-delete-dialogs.tsx
@@ -7009,6 +7059,11 @@ msgstr "Diabaikan. Hubungkan kembali kapan saja dari pengaturan MCP."
 msgid "Display name"
 msgstr "Nama tampilan"
 
+#. js-lingui-explicit-id
+#: packages/i18n/src/avatar-messages.ts
+msgid "DJ"
+msgstr ""
+
 #: apps/web/src/pages/shell/sidebar/sidebar-footer.tsx
 msgid "Docs"
 msgstr "Dokumentasi"
@@ -7261,6 +7316,10 @@ msgstr "Email terkirim"
 msgid "Email setup guide"
 msgstr "Panduan penyiapan email"
 
+#: apps/web/src/pages/plugins/PluginSubmissionsPanel.tsx
+msgid "Email submitter"
+msgstr ""
+
 #: apps/mobile/app/(settings)/account.tsx
 #: apps/web/src/components/account/FeedbackDialog.tsx
 msgid "Email us"
@@ -7404,6 +7463,11 @@ msgstr "Entri"
 #: apps/web/src/pages/space/Calendar.tsx
 msgid "Entry title"
 msgstr "Judul entri"
+
+#. js-lingui-explicit-id
+#: packages/i18n/src/avatar-messages.ts
+msgid "Envelope"
+msgstr ""
 
 #: apps/web/src/components/computers/ComputerProviderSettings.tsx
 msgid "Environment ID"
@@ -7818,6 +7882,11 @@ msgstr "Selesai."
 msgid "Finishing MCP connection…"
 msgstr "Menyelesaikan koneksi MCP…"
 
+#. js-lingui-explicit-id
+#: packages/i18n/src/avatar-messages.ts
+msgid "Flower"
+msgstr ""
+
 #: packages/i18n/src/app-icon.ts
 msgid "Flower"
 msgstr "Bunga"
@@ -7919,6 +7988,11 @@ msgstr "Nama lengkap"
 msgid "Fullscreen"
 msgstr "Layar penuh"
 
+#. js-lingui-explicit-id
+#: packages/i18n/src/avatar-messages.ts
+msgid "Gardener"
+msgstr ""
+
 #: apps/mobile/app/(settings)/model-connection.tsx
 #: apps/web/src/pages/model-settings/connection-controls.tsx
 #: apps/web/src/pages/onboarding/model-step.tsx
@@ -7943,6 +8017,14 @@ msgstr "Umum"
 #: apps/web/src/pages/shell/bots/avatar-studio-popover.tsx
 msgid "Generate"
 msgstr "Buat"
+
+#: apps/web/src/pages/shell/bots/custom-avatars-option.tsx
+msgid "Generate a matching set"
+msgstr ""
+
+#: apps/web/src/pages/shell/bots/avatar-studio-popover.tsx
+msgid "Generate a portrait"
+msgstr ""
 
 #: apps/mobile/app/(settings)/billing.tsx
 msgid "Get a free month for each friend who starts a trial."
@@ -7991,6 +8073,11 @@ msgstr "Dapatkan aplikasi seluler"
 msgid "Getting ready"
 msgstr "Sedang menyiapkan"
 
+#. js-lingui-explicit-id
+#: packages/i18n/src/avatar-messages.ts
+msgid "Gift"
+msgstr ""
+
 #: apps/mobile/lib/routines/routine.ts
 #: apps/web/src/pages/routines/routine-editor/add-trigger-menu.tsx
 #: apps/web/src/pages/routines/routine-editor/trigger-cards.tsx
@@ -8012,6 +8099,11 @@ msgstr "Beri bot alamat email"
 msgid "Give a friend {weeks} weeks free"
 msgstr "Beri teman {weeks} minggu gratis"
 
+#. js-lingui-explicit-id
+#: packages/i18n/src/avatar-messages.ts
+msgid "Globe"
+msgstr ""
+
 #: apps/web/src/pages/NotFound.tsx
 msgid "Go home"
 msgstr "Ke beranda"
@@ -8031,6 +8123,11 @@ msgstr "Izinkan"
 #: apps/web/src/pages/auth/AdminAccessPage.tsx
 msgid "Granting…"
 msgstr "Mengizinkan…"
+
+#. js-lingui-explicit-id
+#: packages/i18n/src/avatar-messages.ts
+msgid "Graphic"
+msgstr ""
 
 #: apps/mobile/components/integrations/add-custom-integration.tsx
 msgid "GraphQL endpoint"
@@ -8166,9 +8263,19 @@ msgstr "Header"
 msgid "Heading after sign-in"
 msgstr "Judul setelah masuk"
 
+#. js-lingui-explicit-id
+#: packages/i18n/src/avatar-messages.ts
+msgid "Headphones"
+msgstr ""
+
 #: packages/i18n/src/app-icon.ts
 msgid "Headphones"
 msgstr "Headphone"
+
+#. js-lingui-explicit-id
+#: packages/i18n/src/avatar-messages.ts
+msgid "Headwear"
+msgstr ""
 
 #: apps/mobile/app/(settings)/voice.tsx
 #: apps/web/src/pages/settings/VoiceSettingsOverlay.tsx
@@ -8525,8 +8632,7 @@ msgstr "Kotak masuk"
 msgid "Inbox & email"
 msgstr "Kotak masuk & email"
 
-#: apps/mobile/lib/bots/bot-template-copy.ts
-#: apps/web/src/components/bot-templates/bot-template-copy.ts
+#: packages/i18n/src/bot-template-copy.ts
 msgid "Inbox triage"
 msgstr "Triase kotak masuk"
 
@@ -8905,6 +9011,11 @@ msgstr "Labs"
 #: apps/web/src/pages/settings/AccountSettingsOverlay.tsx
 msgid "Language"
 msgstr "Bahasa"
+
+#. js-lingui-explicit-id
+#: packages/i18n/src/avatar-messages.ts
+msgid "Laptop"
+msgstr ""
 
 #: packages/i18n/src/computer-usage.ts
 msgid "Large"
@@ -9313,6 +9424,11 @@ msgstr "Rendah"
 msgid "Made by bots"
 msgstr "Dibuat oleh bot"
 
+#. js-lingui-explicit-id
+#: packages/i18n/src/avatar-messages.ts
+msgid "Magnifying glass"
+msgstr ""
+
 #: apps/mobile/app/_layout.tsx
 #: apps/mobile/app/(settings)/labs.tsx
 #: apps/mobile/app/mail/index.tsx
@@ -9482,6 +9598,11 @@ msgstr "Tabel Markdown"
 #: packages/i18n/src/plugin-category-messages.ts
 msgid "Marketing"
 msgstr "Pemasaran"
+
+#. js-lingui-explicit-id
+#: packages/i18n/src/avatar-messages.ts
+msgid "Matte"
+msgstr ""
 
 #: packages/i18n/src/thinking-level.ts
 msgid "Max"
@@ -9761,6 +9882,11 @@ msgstr "Perpesanan"
 msgid "Microphone failed"
 msgstr "Mikrofon gagal"
 
+#. js-lingui-explicit-id
+#: packages/i18n/src/avatar-messages.ts
+msgid "avatar.pack.minimal"
+msgstr ""
+
 #: packages/i18n/src/thinking-level.ts
 msgid "Minimal"
 msgstr "Minimal"
@@ -9945,8 +10071,7 @@ msgstr "Aplikasi lainnya"
 msgid "More providers"
 msgstr "Penyedia lainnya"
 
-#: apps/mobile/lib/bots/bot-template-copy.ts
-#: apps/web/src/components/bot-templates/bot-template-copy.ts
+#: packages/i18n/src/bot-template-copy.ts
 msgid "Morning briefing"
 msgstr "Ringkasan pagi"
 
@@ -10378,6 +10503,11 @@ msgstr "Minggu depan"
 msgid "No"
 msgstr "Tidak"
 
+#. js-lingui-explicit-id
+#: packages/i18n/src/avatar-messages.ts
+msgid "No accessory"
+msgstr ""
+
 #: apps/mobile/app/(settings)/ai-data-sharing.tsx
 msgid "No AI services configured."
 msgstr "Tidak ada layanan AI yang dikonfigurasi."
@@ -10459,6 +10589,11 @@ msgstr "Tidak ada percakapan"
 #: apps/web/src/pages/space/Collections.tsx
 msgid "No CRM lists yet"
 msgstr "Belum ada daftar CRM"
+
+#. js-lingui-explicit-id
+#: packages/i18n/src/avatar-messages.ts
+msgid "No headwear"
+msgstr ""
 
 #: apps/mobile/components/vault/credential-provider-sheets.tsx
 #: apps/web/src/components/credential-providers/ProviderLogins.tsx
@@ -10671,6 +10806,11 @@ msgstr "Tidak ada penggunaan untuk pilihan ini."
 #: packages/i18n/src/vault.ts
 msgid "No website and password columns found."
 msgstr "Kolom situs web dan kata sandi tidak ditemukan."
+
+#. js-lingui-explicit-id
+#: packages/i18n/src/avatar-messages.ts
+msgid "None"
+msgstr ""
 
 #: apps/mobile/app/(settings)/billing.tsx
 #: apps/mobile/app/(settings)/spending-limit.tsx
@@ -11299,10 +11439,11 @@ msgstr "Opsi organisasi"
 msgid "Organization settings"
 msgstr "Pengaturan organisasi"
 
-#: apps/mobile/app/(settings)/general.tsx
-#: apps/mobile/app/bot-settings.tsx
-#: apps/web/src/pages/settings/AccountSettingsOverlay.tsx
-#: apps/web/src/pages/shell/bots/avatar-studio-popover.tsx
+#. js-lingui-explicit-id
+#: packages/i18n/src/avatar-messages.ts
+msgid "Original"
+msgstr ""
+
 #: packages/i18n/src/app-icon.ts
 msgid "Original"
 msgstr "Asli"
@@ -11350,6 +11491,11 @@ msgstr "Model lainnya…"
 #: apps/web/src/pages/shell/chat/products-block.tsx
 msgid "Out of stock"
 msgstr "Stok habis"
+
+#. js-lingui-explicit-id
+#: packages/i18n/src/avatar-messages.ts
+msgid "Outfit"
+msgstr ""
 
 #: apps/web/src/pages/settings/UsageSettingsPanel.tsx
 msgid "Output"
@@ -11745,6 +11891,11 @@ msgstr "Pilih acara MCP"
 msgid "Pick an MCP server"
 msgstr "Pilih server MCP"
 
+#. js-lingui-explicit-id
+#: packages/i18n/src/avatar-messages.ts
+msgid "Pilot"
+msgstr ""
+
 #: apps/mobile/app/pages.tsx
 #: apps/mobile/components/inbox/bot-organize-modal.tsx
 #: apps/mobile/components/media/image-markup.tsx
@@ -11869,8 +12020,7 @@ msgstr "Kirim pesan obrolan saat pemeriksaan tidak menemukan perubahan. Rutinita
 msgid "Post comment"
 msgstr "Kirim komentar"
 
-#: apps/mobile/lib/bots/bot-template-copy.ts
-#: apps/web/src/components/bot-templates/bot-template-copy.ts
+#: packages/i18n/src/bot-template-copy.ts
 msgid "PR reviewer"
 msgstr "Peninjau PR"
 
@@ -12135,12 +12285,13 @@ msgstr "Kutip pilihan"
 msgid "Quotes"
 msgstr "Kutipan"
 
+#. js-lingui-explicit-id
+#: packages/i18n/src/avatar-messages.ts
+msgid "Rain hat"
+msgstr ""
+
 #: apps/mobile/app/(settings)/ai-data-sharing.tsx
-#: apps/mobile/app/(settings)/general.tsx
-#: apps/mobile/app/bot-settings.tsx
-#: apps/web/src/pages/settings/AccountSettingsOverlay.tsx
 #: apps/web/src/pages/shell/bots/agent-import.tsx
-#: apps/web/src/pages/shell/bots/avatar-studio-popover.tsx
 msgid "Rakazo"
 msgstr "Rakazo"
 
@@ -12155,6 +12306,11 @@ msgstr "Rakazo gratis untuk di-host sendiri. Jika Anda ingin mendukungnya, pelan
 #: apps/web/src/components/models/ProviderSettingsForm.tsx
 msgid "rakazo-shared and IDs starting with bot- are reserved for Rakazo."
 msgstr "rakazo-shared dan ID yang diawali bot- dicadangkan untuk Rakazo."
+
+#. js-lingui-explicit-id
+#: packages/i18n/src/avatar-messages.ts
+msgid "Ranger"
+msgstr ""
 
 #: apps/mobile/app/(settings)/account.tsx
 msgid "Rate Rakazo"
@@ -12316,6 +12472,11 @@ msgstr "Menghubungkan ulang tidak akan memulihkan pilihan model utama atau pilih
 #: packages/i18n/src/model-disconnect.ts
 msgid "Reconnecting will not restore the main model choice that uses this connection."
 msgstr "Menghubungkan ulang tidak akan memulihkan pilihan model utama yang menggunakan koneksi ini."
+
+#. js-lingui-explicit-id
+#: packages/i18n/src/avatar-messages.ts
+msgid "Record"
+msgstr ""
 
 #: apps/web/src/components/teach/TeachComputerOverlay.tsx
 msgid "Recording may have started, but the view could not refresh"
@@ -13093,8 +13254,7 @@ msgstr "Tinjau halaman"
 msgid "Reviewer notes"
 msgstr "Catatan peninjau"
 
-#: apps/mobile/lib/bots/bot-template-copy.ts
-#: apps/web/src/components/bot-templates/bot-template-copy.ts
+#: packages/i18n/src/bot-template-copy.ts
 msgid "Reviews pull requests waiting on you"
 msgstr "Meninjau pull request yang menunggu Anda"
 
@@ -13125,6 +13285,11 @@ msgstr "Dicabut"
 #: apps/mobile/components/computers/computer-keyboard-bar.tsx
 msgid "Right"
 msgstr "Kanan"
+
+#. js-lingui-explicit-id
+#: packages/i18n/src/avatar-messages.ts
+msgid "Rocket"
+msgstr ""
 
 #. placeholder {0}: member.name
 #: apps/web/src/pages/shell/bots/bot-access-section.tsx
@@ -13270,6 +13435,11 @@ msgstr "Berjalan di akun {0} Anda."
 #: apps/web/src/pages/routines/routine-editor/trigger-cards.tsx
 msgid "Runs when this bot receives a verified message from this provider."
 msgstr "Berjalan saat bot ini menerima pesan terverifikasi dari penyedia ini."
+
+#. js-lingui-explicit-id
+#: packages/i18n/src/avatar-messages.ts
+msgid "Sailor"
+msgstr ""
 
 #. js-lingui-explicit-id
 #: packages/i18n/src/plugin-category-messages.ts
@@ -14609,8 +14779,7 @@ msgstr "Diurutkan menurut {column}, naik"
 msgid "Sorted by {column}, descending"
 msgstr "Diurutkan menurut {column}, turun"
 
-#: apps/mobile/lib/bots/bot-template-copy.ts
-#: apps/web/src/components/bot-templates/bot-template-copy.ts
+#: packages/i18n/src/bot-template-copy.ts
 msgid "Sorts new email and drafts the replies"
 msgstr "Menyortir email baru dan membuat draf balasannya"
 
@@ -14700,6 +14869,11 @@ msgstr "Batas pengeluaran"
 #: apps/web/src/pages/space/Mail.tsx
 msgid "Split view"
 msgstr "Tampilan terbagi"
+
+#. js-lingui-explicit-id
+#: packages/i18n/src/avatar-messages.ts
+msgid "Sprout"
+msgstr ""
 
 #: packages/i18n/src/app-icon.ts
 msgid "Sprout"
@@ -15562,6 +15736,14 @@ msgstr "Perangkat ini"
 msgid "This draft isn't available"
 msgstr "Draf ini tidak tersedia"
 
+#: apps/web/src/pages/shell/bots/custom-avatars-option.tsx
+msgid "This draft will be lost if you reload the page."
+msgstr ""
+
+#: apps/mobile/app/(settings)/general.tsx
+msgid "This draft will be lost if you restart the app."
+msgstr ""
+
 #: packages/i18n/src/user-error.ts
 msgid "This email already has an account. Sign in the way you did before, then link this sign-in method in settings."
 msgstr "Email ini sudah memiliki akun. Masuk dengan cara yang sama seperti sebelumnya, lalu tautkan metode masuk ini di pengaturan."
@@ -15984,8 +16166,7 @@ msgstr "Alat"
 msgid "Tools for your bot."
 msgstr "Alat untuk bot Anda."
 
-#: apps/mobile/lib/bots/bot-template-copy.ts
-#: apps/web/src/components/bot-templates/bot-template-copy.ts
+#: packages/i18n/src/bot-template-copy.ts
 msgid "Topic watch"
 msgstr "Pemantauan topik"
 
@@ -17101,6 +17282,11 @@ msgstr "Cabut semua izin?"
 msgid "Without {names}"
 msgstr "Tanpa {names}"
 
+#. js-lingui-explicit-id
+#: packages/i18n/src/avatar-messages.ts
+msgid "Wizard hat"
+msgstr ""
+
 #: apps/mobile/components/inbox/inbox-rows.tsx
 #: apps/web/src/pages/shell/sidebar/sidebar-roster.tsx
 msgid "Woke"
@@ -17321,8 +17507,7 @@ msgstr "Disk komputer Anda hampir penuh. Kosongkan ruang dengan menghapus output
 msgid "Your data"
 msgstr "Data Anda"
 
-#: apps/mobile/lib/bots/bot-template-copy.ts
-#: apps/web/src/components/bot-templates/bot-template-copy.ts
+#: packages/i18n/src/bot-template-copy.ts
 msgid "Your day at a glance, every weekday morning"
 msgstr "Ringkasan hari Anda, setiap pagi hari kerja"
 
